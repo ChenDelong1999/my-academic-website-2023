@@ -83,10 +83,24 @@ sections:
     id: publications
     content:
       title: ' '
-      subtitle: 'Selected first \& co-first aurthor papers. See full publication list in <a href="https://scholar.google.com/citations?user=7PW095gAAAAJ"><strong>Google Scholar <i class="fas fa-graduation-cap"></i></strong></a>'
+      subtitle: 'Selected first \& co-first author papers. See full publication list in <a href="https://scholar.google.com/citations?user=7PW095gAAAAJ"><strong>Google Scholar <i class="fas fa-graduation-cap"></i></strong></a>'
       text: '
 <br>
 
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 25px;">
+  <div style="flex: 1 1 440px;">
+    <span style="font-size: 18px;"><a href="https://arxiv.org/abs/2610.27914"><strong>World Models with Configurable Perception</strong></a></span>
+    <br>
+    <span>Yijun Shen*, <strong><u>Delong Chen</u></strong>*, Xianming Hu, Kai Zhang, Pascale Fung</span>
+    <br>ICLR 2027
+    <br><a href="https://github.com/yijunshens/ConfigWM"> [<i class="fab fa-github"></i> yijunshens/ConfigWM]</a>
+    <a href="https://configwm.github.io/"> [<i class="fas fa-globe"></i> Project Page]</a>
+    <a href="https://huggingface.co/datasets/YijunShen/ConfigWM"> [<i class="fas fa-database"></i> Dataset]</a>
+  </div>
+  <a href="figures/configwm.png" style="margin-inline: auto;">
+    <img src="figures/configwm.png" alt="ConfigWM architecture with task-conditioned encoders and an action-conditioned predictor" style="width: auto; height: 150px; object-fit: contain;" />
+  </a>
+</div>
 
 <div style="display: flex; justify-content: space-between; align-items: center;  margin-bottom: 25px;">
   <div style="flex-grow: 1;">
